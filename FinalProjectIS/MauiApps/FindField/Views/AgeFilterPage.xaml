@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="FindField.Views.AgeFilterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:FindField.ViewModels"
+    x:DataType="vm:AgeFilterViewModel"
+    Title="{Binding Title}"
+    FlowDirection="RightToLeft">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Label Text="{Binding Heading}" FontSize="26" FontAttributes="Bold" />
+            <Label Text="{Binding Description}" FontSize="16" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

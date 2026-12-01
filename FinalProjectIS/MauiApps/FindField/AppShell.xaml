@@ -3,12 +3,12 @@
     x:Class="FindField.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:FindField"
-    Title="FindField">
-
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
-
+    xmlns:views="clr-namespace:FindField.Views"
+    Title="FindField"
+    FlyoutBehavior="Flyout">
+    <ShellContent Title="מגרשים" Route="Fields" ContentTemplate="{DataTemplate views:FieldsPage}" />
+    <ShellContent Title="משחקים פעילים" Route="Games" ContentTemplate="{DataTemplate views:GamesPage}" />
+    <ShellContent Title="סינון גיל" Route="AgeFilter" ContentTemplate="{DataTemplate views:AgeFilterPage}" />
+    <ShellContent Title="פתיחת משחק" Route="NewGame" ContentTemplate="{DataTemplate views:NewGamePage}" />
+    <ShellContent Title="צ׳ק־אין" Route="CheckIn" ContentTemplate="{DataTemplate views:CheckInPage}" />
 </Shell>
