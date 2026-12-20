@@ -5,7 +5,17 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:views="clr-namespace:FindField.Views"
     Title="FindField"
+    FlowDirection="LeftToRight"
     FlyoutBehavior="Flyout">
+    <ShellContent Title="ברוכים הבאים" Route="Welcome" ContentTemplate="{DataTemplate views:WelcomePage}" />
+    <ShellContent Title="התחברות" Route="Login" ContentTemplate="{DataTemplate views:LoginPage}" />
+    <ShellContent Title="הרשמה" Route="Register" ContentTemplate="{DataTemplate views:RegisterPage}" />
+    <ShellContent Title="התנתקות" Route="Logout" ContentTemplate="{DataTemplate views:LogoutPage}" />
+    <ShellContent Title="שינוי סיסמה" Route="UpdatePassword" ContentTemplate="{DataTemplate views:UpdatePasswordPage}" />
+    <ShellContent Title="עדכון פרטים" Route="UpdateUserDetail" ContentTemplate="{DataTemplate views:UpdateUserDetailPage}" />
+    <ShellContent Title="ניהול משתמשים" Route="Admin" ContentTemplate="{DataTemplate views:AdminPage}" />
+    <ShellContent Title="אודות" Route="About" ContentTemplate="{DataTemplate views:AboutPage}" />
+    <ShellContent Title="צור קשר" Route="Contact" ContentTemplate="{DataTemplate views:ContactPage}" />
     <ShellContent Title="מגרשים" Route="Fields" ContentTemplate="{DataTemplate views:FieldsPage}" />
     <ShellContent Title="משחקים פעילים" Route="Games" ContentTemplate="{DataTemplate views:GamesPage}" />
     <ShellContent Title="סינון גיל" Route="AgeFilter" ContentTemplate="{DataTemplate views:AgeFilterPage}" />

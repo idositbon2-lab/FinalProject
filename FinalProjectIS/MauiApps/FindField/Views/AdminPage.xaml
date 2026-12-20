@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="FindField.Views.AdminPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="ניהול משתמשים"
+    FlowDirection="RightToLeft">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Label Text="ניהול משתמשים" FontSize="26" FontAttributes="Bold" />
+            <Label Text="רשימת משתמשים" />
+            <CollectionView x:Name="UsersList" HeightRequest="180">
+                <CollectionView.EmptyView>
+                    <Label Text="אין משתמשים להצגה" />
+                </CollectionView.EmptyView>
+            </CollectionView>
+            <Button Text="עדכן תפקיד" IsEnabled="False" />
+            <Button Text="חסום משתמש" IsEnabled="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage
+    x:Class="FindField.Views.RegisterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="הרשמה"
+    FlowDirection="RightToLeft">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="12">
+            <Label Text="הרשמה" FontSize="26" FontAttributes="Bold" />
+            <Entry x:Name="DisplayNameEntry" Placeholder="שם תצוגה" />
+            <Entry x:Name="EmailEntry" Placeholder="דוא״ל" Keyboard="Email" />
+            <Entry x:Name="PasswordEntry" Placeholder="סיסמה" IsPassword="True" />
+            <Entry x:Name="ConfirmPasswordEntry" Placeholder="אימות סיסמה" IsPassword="True" />
+            <Button Text="הירשם" IsEnabled="False" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
