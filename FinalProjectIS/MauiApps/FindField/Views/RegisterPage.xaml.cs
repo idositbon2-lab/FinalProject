@@ -1,3 +1,5 @@
+using FindField.ViewModels;
+
 namespace FindField.Views;
 
 public partial class RegisterPage : ContentPage
@@ -5,5 +7,6 @@ public partial class RegisterPage : ContentPage
     public RegisterPage()
     {
         InitializeComponent();
+        BindingContext = new RegisterViewModel();
     }
 }

@@ -1,3 +1,5 @@
+using FindField.ViewModels;
+
 namespace FindField.Views;
 
 public partial class LogoutPage : ContentPage
@@ -5,11 +7,12 @@ public partial class LogoutPage : ContentPage
     public LogoutPage()
     {
         InitializeComponent();
+        BindingContext = new LogoutViewModel();
     }
 
     private async void OnLogoutClicked(object? sender, EventArgs e)
     {
-        Models.AppSession.SignOut();
+        ((LogoutViewModel)BindingContext).SignOut();
         await Shell.Current.GoToAsync("//Welcome");
     }
 }

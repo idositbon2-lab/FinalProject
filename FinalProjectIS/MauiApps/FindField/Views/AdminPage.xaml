@@ -3,12 +3,14 @@
     x:Class="FindField.Views.AdminPage"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    Title="ניהול משתמשים"
+    xmlns:vm="clr-namespace:FindField.ViewModels"
+    x:DataType="vm:AdminViewModel"
+    Title="{Binding Title}"
     FlowDirection="RightToLeft">
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="12">
-            <Label Text="ניהול משתמשים" FontSize="26" FontAttributes="Bold" />
-            <Label Text="רשימת משתמשים" />
+            <Label Text="{Binding Heading}" FontSize="26" FontAttributes="Bold" />
+            <Label Text="{Binding Description}" />
             <CollectionView x:Name="UsersList" HeightRequest="180">
                 <CollectionView.EmptyView>
                     <Label Text="אין משתמשים להצגה" />

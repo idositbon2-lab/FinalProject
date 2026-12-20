@@ -1,3 +1,5 @@
+using FindField.ViewModels;
+
 namespace FindField.Views;
 
 public partial class WelcomePage : ContentPage
@@ -5,6 +7,7 @@ public partial class WelcomePage : ContentPage
     public WelcomePage()
     {
         InitializeComponent();
+        BindingContext = new WelcomeViewModel();
     }
 
     private async void OnLoginClicked(object? sender, EventArgs e)

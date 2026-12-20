@@ -3,14 +3,16 @@
     x:Class="FindField.Views.ContactPage"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    Title="צור קשר"
+    xmlns:vm="clr-namespace:FindField.ViewModels"
+    x:DataType="vm:ContactViewModel"
+    Title="{Binding Title}"
     FlowDirection="RightToLeft">
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="12">
-            <Label Text="צור קשר" FontSize="26" FontAttributes="Bold" />
-            <Entry x:Name="NameEntry" Placeholder="שם" />
-            <Entry x:Name="EmailEntry" Placeholder="דוא״ל" Keyboard="Email" />
-            <Editor x:Name="MessageEntry" Placeholder="הודעה" HeightRequest="120" />
+            <Label Text="{Binding Heading}" FontSize="26" FontAttributes="Bold" />
+            <Entry x:Name="NameEntry" Text="{Binding Name, Mode=TwoWay}" Placeholder="שם" />
+            <Entry x:Name="EmailEntry" Text="{Binding Email, Mode=TwoWay}" Placeholder="דוא״ל" Keyboard="Email" />
+            <Editor x:Name="MessageEntry" Text="{Binding Message, Mode=TwoWay}" Placeholder="הודעה" HeightRequest="120" />
             <Button Text="שלח" IsEnabled="False" />
         </VerticalStackLayout>
     </ScrollView>
