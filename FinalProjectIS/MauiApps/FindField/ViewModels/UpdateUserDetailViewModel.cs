@@ -1,10 +1,26 @@
 namespace FindField.ViewModels;
 
-public sealed class UpdateUserDetailViewModel
+public sealed class UpdateUserDetailViewModel : BaseViewModel
 {
-    public string Title => "עדכון פרטים";
+    public UpdateUserDetailViewModel() : base("עדכון פרטים")
+    {
+    }
+
     public string Heading => "עדכון פרטים";
 
-    public string DisplayName { get; set; } = string.Empty;
-    public string Email { get; set; } = string.Empty;
+    private string _displayName = string.Empty;
+
+    public string DisplayName
+    {
+        get => _displayName;
+        set => SetProperty(ref _displayName, value);
+    }
+
+    private string _email = string.Empty;
+
+    public string Email
+    {
+        get => _email;
+        set => SetProperty(ref _email, value);
+    }
 }

@@ -1,8 +1,11 @@
 namespace FindField.ViewModels;
 
-public sealed class LogoutViewModel
+public sealed class LogoutViewModel : BaseViewModel
 {
-    public string Title => "התנתקות";
+    public LogoutViewModel() : base("התנתקות")
+    {
+    }
+
     public string Heading => "התנתקות";
     public string Description => "האם ברצונך להתנתק?";
 

@@ -1,10 +1,26 @@
 namespace FindField.ViewModels;
 
-public sealed class LoginViewModel
+public sealed class LoginViewModel : BaseViewModel
 {
-    public string Title => "התחברות";
+    public LoginViewModel() : base("התחברות")
+    {
+    }
+
     public string Heading => "התחברות";
 
-    public string Email { get; set; } = string.Empty;
-    public string Password { get; set; } = string.Empty;
+    private string _email = string.Empty;
+
+    public string Email
+    {
+        get => _email;
+        set => SetProperty(ref _email, value);
+    }
+
+    private string _password = string.Empty;
+
+    public string Password
+    {
+        get => _password;
+        set => SetProperty(ref _password, value);
+    }
 }

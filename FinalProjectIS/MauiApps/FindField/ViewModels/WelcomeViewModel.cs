@@ -1,8 +1,11 @@
 namespace FindField.ViewModels;
 
-public sealed class WelcomeViewModel
+public sealed class WelcomeViewModel : BaseViewModel
 {
-    public string Title => "ברוכים הבאים";
+    public WelcomeViewModel() : base("ברוכים הבאים")
+    {
+    }
+
     public string Heading => "ברוכים הבאים ל־FindField";
     public string Description => "מצאו מגרשים ומשחקי כדורגל באזור שלכם.";
 }
