@@ -1,10 +1,13 @@
-﻿namespace FindField
+using FindField.Views;
+
+namespace FindField;
+
+public partial class AppShell : Shell
 {
-    public partial class AppShell : Shell
+    public AppShell(LoginPage loginPage, RegisterPage registerPage)
     {
-        public AppShell()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
+        LoginScreen.Content = loginPage;
+        RegisterScreen.Content = registerPage;
     }
 }

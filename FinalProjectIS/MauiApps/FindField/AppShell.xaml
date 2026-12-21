@@ -8,8 +8,8 @@
     FlowDirection="LeftToRight"
     FlyoutBehavior="Flyout">
     <ShellContent Title="ברוכים הבאים" Route="Welcome" ContentTemplate="{DataTemplate views:WelcomePage}" />
-    <ShellContent Title="התחברות" Route="Login" ContentTemplate="{DataTemplate views:LoginPage}" />
-    <ShellContent Title="הרשמה" Route="Register" ContentTemplate="{DataTemplate views:RegisterPage}" />
+    <ShellContent Title="התחברות" x:Name="LoginScreen" Route="Login" />
+    <ShellContent Title="הרשמה" x:Name="RegisterScreen" Route="Register" />
     <ShellContent Title="התנתקות" Route="Logout" ContentTemplate="{DataTemplate views:LogoutPage}" />
     <ShellContent Title="שינוי סיסמה" Route="UpdatePassword" ContentTemplate="{DataTemplate views:UpdatePasswordPage}" />
     <ShellContent Title="עדכון פרטים" Route="UpdateUserDetail" ContentTemplate="{DataTemplate views:UpdateUserDetailPage}" />

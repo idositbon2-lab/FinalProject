@@ -14,7 +14,8 @@
             <Entry x:Name="EmailEntry" Text="{Binding Email, Mode=TwoWay}" Placeholder="דוא״ל" Keyboard="Email" />
             <Entry x:Name="PasswordEntry" Text="{Binding Password, Mode=TwoWay}" Placeholder="סיסמה" IsPassword="True" />
             <Entry x:Name="ConfirmPasswordEntry" Text="{Binding ConfirmPassword, Mode=TwoWay}" Placeholder="אימות סיסמה" IsPassword="True" />
-            <Button Text="הירשם" IsEnabled="False" />
+            <Button Text="הירשם" Command="{Binding RegisterCommand}" IsEnabled="{Binding IsNotLoading}" />
+            <Label Text="{Binding Message}" />
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

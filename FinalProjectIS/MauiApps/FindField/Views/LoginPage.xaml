@@ -12,7 +12,8 @@
             <Label Text="{Binding Heading}" FontSize="26" FontAttributes="Bold" />
             <Entry x:Name="EmailEntry" Text="{Binding Email, Mode=TwoWay}" Placeholder="דוא״ל" Keyboard="Email" />
             <Entry x:Name="PasswordEntry" Text="{Binding Password, Mode=TwoWay}" Placeholder="סיסמה" IsPassword="True" />
-            <Button Text="התחבר" IsEnabled="False" />
+            <Button Text="התחבר" Command="{Binding LoginCommand}" IsEnabled="{Binding IsNotLoading}" />
+            <Label Text="{Binding Message}" />
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

@@ -1,4 +1,7 @@
-﻿using Microsoft.Extensions.Logging;
+using FindField.Services;
+using FindField.ViewModels;
+using FindField.Views;
+using Microsoft.Extensions.Logging;
 
 namespace FindField
 {
@@ -14,6 +17,13 @@ namespace FindField
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
                 });
+
+            builder.Services.AddSingleton<IDatabaseService, SQLiteDatabaseService>();
+            builder.Services.AddTransient<LoginViewModel>();
+            builder.Services.AddTransient<RegisterViewModel>();
+            builder.Services.AddTransient<LoginPage>();
+            builder.Services.AddTransient<RegisterPage>();
+            builder.Services.AddTransient<AppShell>();
 
 #if DEBUG
     		builder.Logging.AddDebug();
